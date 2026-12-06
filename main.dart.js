@@ -80235,7 +80235,7 @@ case 8:if(a1.b===200){n.x2.t("Account created successfully")
 A.F("Account created successfully")
 q=1
 s=1
-break}else if(a1.b===400){n.x2.t("Invalid role.")
+break}else if(a1.b===528){n.x2.t("Invalid role.")
 A.F("Account created fail. Invalid role.")
 q=2
 s=1
@@ -80243,8 +80243,8 @@ break}else if(a1.b===525){n.x2.t("You have been blocked by the system.")
 A.F("You have been blocked by the system.")
 q=2
 s=1
-break}else if(a1.b===501){n.x2.t("Provided data are not in correct format.")
-A.F("Account created fail. Provided data are not in correct format.")
+break}else if(a1.b===526){n.x2.t(".")
+A.F("Account created fail.Password must be between 8 and 72 characters.")
 q=4
 s=1
 break}else if(a1.b===502){n.x2.t("Email already exists.")
